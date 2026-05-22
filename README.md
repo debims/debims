@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 Hi, I'm debims!
 
-<!--
-**debims/debims** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛡️ About Me
+- 🎓 2nd Year Cybersecurity Student
+- 🎯 Aspiring Security Analyst
+- 🗺️ Currently learning network security, Linux administration, and script automation.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack & Tools
+- **Languages:** Python, Bash
+- **OS:** Linux (Ubuntu/Kali), Windows
+- **Tools:** Wireshark, Nmap, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Connect with Me
+
